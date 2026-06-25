@@ -1,8 +1,8 @@
-# jewelry_test
+# L'Atelier Minuit
 
-**Sculpté par le Temps** — expérience de défilement cinématique pour une marque de joaillerie de luxe.
+**L'Atelier Minuit** — boutique de joaillerie contemporaine en ligne, avec une page d'accueil en défilement cinématique. *« Sculpté par le temps. Porté par vous »* est le slogan de campagne.
 
-Page unique React + TypeScript + Vite : le défilement scrube deux vidéos d'arrière-plan tandis que le texte éditorial se dissout et que des panneaux produit glissent à l'écran.
+Application React + TypeScript + Vite : sur l'accueil, le défilement scrube deux vidéos d'arrière-plan tandis que le texte éditorial se dissout et que des panneaux produit glissent à l'écran. Les pages Atelier, Notre histoire et Contact complètent la boutique.
 
 ## Stack
 
